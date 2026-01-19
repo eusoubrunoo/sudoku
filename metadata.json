@@ -1,0 +1,5 @@
+{
+  "name": "Sudoku Master AI",
+  "description": "A sophisticated Sudoku game featuring multiple difficulties, real-time validation, and an AI-powered hint system using Gemini to explain complex logic.",
+  "requestFramePermissions": []
+}
